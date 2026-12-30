@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Alok Kumar — Software Engineer</title>
+  <desc id="desc">A dark navy banner with cyan geometric accents and the text Software Engineer, Full-Stack Developer, Competitive Programmer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="1" stop-color="#102b49"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <circle cx="1030" cy="60" r="190" fill="none" stroke="#1e4770" stroke-width="1.5"/>
+  <circle cx="1030" cy="60" r="140" fill="none" stroke="#1e4770" stroke-width="1.5"/>
+  <path d="M860 320 L1120 60 M940 320 L1200 60" stroke="#1e4770" stroke-width="1.5" opacity=".7"/>
+  <rect x="72" y="66" width="54" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="72" y="145" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">ALOK KUMAR</text>
+  <text x="75" y="190" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" letter-spacing="1.2">SOFTWARE ENGINEER</text>
+  <text x="75" y="232" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Full-Stack Developer  ·  Competitive Programmer</text>
+  <text x="75" y="278" fill="#67e8f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">IIT (BHU), VARANASI  /  CLASS OF 2027</text>
+  <path d="M1000 205 l35 -35 35 35 -35 35z" fill="none" stroke="url(#accent)" stroke-width="3"/>
+  <circle cx="1070" cy="115" r="7" fill="#22d3ee"/>
+</svg>
