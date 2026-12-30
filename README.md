@@ -14,7 +14,7 @@
 
 ### About
 
-I'm a final-year B.Tech student in Chemical Engineering at **IIT (BHU), Varanasi**, graduating in 2027. I enjoy building practical software, solving algorithmic problems, and understanding how systems work end to end.
+I'm a final-year B.Tech student in Chemical Engineering at **IIT (BHU), Varanasi**, graduating in 2027. I enjoy building practical software, solving algorithmic problems, and understanding how systems work end to end. Outside technology, I enjoy **sketching and painting**.
 
 - Building full-stack applications with the MERN stack.
 - Interested in backend engineering, data structures, algorithms, and system design.
